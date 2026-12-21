@@ -54,9 +54,8 @@ window.CONFIG = {
 
   // RIB du Comité (seul moyen de paiement)
   rib: {
-    titulaire: "COMITE DE LA MARNE DE BASKETBALL",
-    iban: "FR76 XXXX XXXX XXXX XXXX XXXX XXX",
-    bic: "XXXXXXXXXXX",
-    banque: "Nom de la banque"
+    titulaire: "CTE DE LA MARNE DE BASKET",
+    iban: "FR76 1513 5205 9008 1044 6528 569",
+    bic: "CEPAFRPP513"
   }
 };
