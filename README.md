@@ -13,7 +13,7 @@ apps-script/Code.gs script à coller dans le Google Sheets
 vercel.json        configuration Vercel
 ```
 
-## 1. Préparer le Google Sheets (5 min)
+## 1. Préparer le Google Sheets
 
 1. Ouvrez le Sheets → **Extensions > Apps Script**.
 2. Supprimez le code présent et collez tout le contenu de `apps-script/Code.gs`.
