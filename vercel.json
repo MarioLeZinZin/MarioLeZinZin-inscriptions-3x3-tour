@@ -1,0 +1,4 @@
+{
+  "outputDirectory": "public",
+  "functions": { "api/inscription.js": { "maxDuration": 20 } }
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscriptions 3x3 Tour – Comité de la Marne de Basketball</title>
+<meta name="description" content="Inscrivez votre équipe aux étapes du 3x3 Tour du Comité de la Marne de Basketball.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script src="/config.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">Comité de la Marne de Basketball</p>
+    <h1><span class="big">3X3</span> <span class="box">TOUR</span></h1>
+    <p class="lead">Inscription d'équipe aux étapes du 3x3 Tour</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="etapes" class="card">
+    <h2>Étapes du 3x3 Tour</h2>
+    <div id="etapes-list" class="etapes"><p class="small">Chargement des étapes…</p></div>
+  </section>
+
+  <form id="form" class="card" novalidate>
+    <h2>Inscrire une équipe</h2>
+
+    <div class="grid2">
+      <label>Étape *
+        <select name="etape" id="etape" required><option value="">Chargement…</option></select>
+      </label>
+      <label>Catégorie *
+        <select name="categorie" id="categorie" required></select>
+      </label>
+    </div>
+
+    <label>Nom d'équipe *
+      <input name="equipe" required maxlength="60" autocomplete="off">
+    </label>
+
+    <div class="grid2">
+      <label>Email de contact *
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>Téléphone de contact *
+        <input type="tel" name="tel" required autocomplete="tel" placeholder="06 12 34 56 78">
+      </label>
+    </div>
+
+    <h3>Joueurs <small>3 minimum, 4 maximum</small></h3>
+    <div id="joueurs"></div>
+
+    <!-- anti-spam : ne pas remplir -->
+    <input type="text" name="site" class="hp" tabindex="-1" autocomplete="off">
+
+    <label class="check">
+      <input type="checkbox" name="consent" required>
+      <span>Je certifie l'exactitude des informations et j'accepte qu'elles soient utilisées par le Comité pour la gestion de l'inscription.</span>
+    </label>
+
+    <div class="paiement">
+      <h3>Paiement par virement uniquement</h3>
+      <p id="tarif"></p>
+      <div id="rib" class="rib"></div>
+      <p class="small">Votre inscription sera validée à réception du virement. Indiquez la <strong>référence d'inscription</strong> (donnée après l'envoi du formulaire) dans le libellé du virement.</p>
+    </div>
+
+    <p id="error" class="error" role="alert"></p>
+    <button type="submit" id="submit">Envoyer la demande d'inscription</button>
+  </form>
+
+  <section id="done" class="card hidden">
+    <h2>Demande envoyée ✅</h2>
+    <p>Merci ! Votre demande d'inscription pour l'équipe <strong id="d-equipe"></strong> a bien été enregistrée.</p>
+    <div class="ref">Référence : <strong id="d-ref"></strong></div>
+    <h3>Pour finaliser l'inscription, effectuez le virement :</h3>
+    <p id="d-tarif"></p>
+    <div id="d-rib" class="rib"></div>
+    <div id="d-nolic" class="nolic-box hidden"></div>
+    <p class="small">⚠️ Indiquez impérativement la référence <strong id="d-ref2"></strong> dans le libellé du virement. L'inscription est validée à réception du paiement ; le Comité vous recontactera par email.</p>
+    <button type="button" id="again" class="secondary">Inscrire une autre équipe</button>
+  </section>
+</main>
+
+<footer>
+  <p>Questions : <a id="contact"></a></p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "inscriptions-3x3-tour-cd51",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Formulaire d'inscription aux étapes du 3x3 Tour – Comité de la Marne de Basketball",
+  "engines": { "node": ">=18" }
+}
